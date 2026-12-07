@@ -23,4 +23,4 @@
 
 ### 🔗 Featured Projects
 
-[**Unbound Decks**](https://unbounddecks.app/) - A deck builder website and companion app for the Unmatched board game, allowing users to create and play with their decks. Made with Laravel, Inertia.js, React and Kotlin.
+[**UNBOUND DECKS**](https://unbounddecks.app/) - A deck builder website and companion app for the Unmatched board game, allowing users to create and play with their decks. Made with Laravel, Inertia.js, React and Kotlin.
